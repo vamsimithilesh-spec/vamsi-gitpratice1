@@ -1,1 +1,6 @@
 "My 1st notes"
+
+My Git Learning Notes
+
+1. Git is a version control system.
+2. GitHub is a website to host Git repositories.
